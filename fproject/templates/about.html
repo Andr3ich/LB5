@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block title %}Моє резюме{% endblock %}
+
+{% block content %}
+    <div class="container my-5">
+        <h1 class="text-center mb-4">Моє резюме</h1>
+        <div class="row">
+            <div class="col-md-6">
+                <h2>Освіта</h2>
+                <h4>Державний торговельно-економічний університет</h4>
+                <p class="mb-0">Бакалавр Software Engineering</p>
+                <p class="text-muted">2021 - 2025</p>
+            </div>
+            <div class="col-md-6">
+                <h2>Досвід роботи</h2>
+                <h4>Web Developer - XYZ компанія</h4>
+                <p class="mb-0">2021 - н.ч.</p>
+                <p class="text-muted">- Розробка і підтримка веб-застосунків</p>
+                <p class="text-muted">- Робота з Python, Django, HTML/CSS, JavaScript, MySQL</p>
+            </div>
+        </div>
+        <div class="row mt-5">
+            <div class="col-md-6">
+                <h2>Навички</h2>
+                <ul class="list-group">
+                    <li class="list-group-item border-0 py-1"><i class="fa fa-cog"></i> Python</li>
+                    <li class="list-group-item border-0 py-1"><i class="fa fa-cog"></i> Django</li>
+                    <li class="list-group-item border-0 py-1"><i class="fa fa-cog"></i> HTML/CSS</li>
+                    <li class="list-group-item border-0 py-1"><i class="fa fa-cog"></i> JavaScript</li>
+                </ul>
+            </div>
+            <div class="col-md-6">
+                <h2>Проєкти</h2>
+                <h4>Сайт для продажу автомобілів</h4>
+                <p class="text-muted mb-0">- Розробка сайту з використанням Django</p>
+                <p class="text-muted">- Інтеграція з API маркетплейсу для отримання даних про автомобілі</p>
+                <h4>Ігровий блог</h4>
+                <p class="text-muted mb-0">- Розробка блогу з використанням Django</p>
+                <p class="text-muted">- Можливість створювати облікові записи користувачів і писати коментарі</p>
+            </div>
+        </div>
+        <div class="row mt-5">
+            <div class="col-md-6">
+                <h2>Контакти</h2>
+                <p class="mb-0"><i class="fa fa-phone"></i> Телефон: +380664415990</p>
+                <p class="mb-0"><i class="fa fa-envelope"></i> Email: example@example.com</p>
+                <p class="mb-0"><i class="fa fa-github"> GitHub: <a href="https://github.com/example"></i>example</a></p>
+            </div>
+            <div class="col-md-6">
+                <h2>Мови</h2>
+                <ul class="list-group">
+                    <li class="list-group-item border-0 py-1"><i class="fa fa-check-circle"></i> Англійська (B2)</li>
+                    <li class="list-group-item border-0 py-1"><i class="fa fa-check-circle"></i> Німецька (B1)</li>
+                    <li class="list-group-item border-0 py-1"><i class="fa fa-check-circle"></i> Українська (рідна)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+{% endblock %}
